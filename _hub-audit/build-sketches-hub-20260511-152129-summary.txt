@@ -1,0 +1,27 @@
+﻿Ron English sketches hub build summary
+Generated: 2026-05-11 15:21:30
+
+Destination hub repo:
+D:\github\ron-english-sketches
+
+Backup folder:
+D:\github-backups\ron-english-sketches-and-drawings\build-sketches-hub-20260511-152129
+
+Created or updated:
+- index.html
+- README.md
+- .nojekyll
+- _hub-audit links and summary files
+
+Linked live repositories:
+- Grins: https://ronenglish-archive.github.io/ron-english-sketches-grins/
+- Aliens: https://ronenglish-archive.github.io/ron-english-sketches-aliens/
+- Animals: https://ronenglish-archive.github.io/ron-english-sketches-animals/
+- Mythic / Dark: https://ronenglish-archive.github.io/ron-english-sketches-mythic-dark/
+- Objects: https://ronenglish-archive.github.io/ron-english-sketches-objects/
+- Pop Culture: https://ronenglish-archive.github.io/ron-english-sketches-pop-culture/
+
+Important:
+- The old large source repo was not changed.
+- The six split content repos were not changed.
+- This script only built the hub repo.
