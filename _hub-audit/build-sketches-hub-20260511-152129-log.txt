@@ -1,9 +1,0 @@
-[2026-05-11 15:21:29] Starting hub build.
-[2026-05-11 15:21:29] Destination hub repo: D:\github\ron-english-sketches
-[2026-05-11 15:21:29] Creating destination backup at: D:\github-backups\ron-english-sketches-and-drawings\build-sketches-hub-20260511-152129
-[2026-05-11 15:21:29] Wrote hub index: D:\github\ron-english-sketches\index.html
-[2026-05-11 15:21:30] Wrote README: D:\github\ron-english-sketches\README.md
-[2026-05-11 15:21:30] Wrote .nojekyll: D:\github\ron-english-sketches\.nojekyll
-[2026-05-11 15:21:30] Wrote hub links CSV: D:\github\ron-english-sketches\_hub-audit\build-sketches-hub-20260511-152129-hub-links.csv
-[2026-05-11 15:21:30] Wrote summary: D:\github\ron-english-sketches\_hub-audit\build-sketches-hub-20260511-152129-summary.txt
-[2026-05-11 15:21:30] Done.
